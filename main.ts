@@ -29,8 +29,8 @@ const TP = 0.02;
 const SL = 0.012;
 const TRAIL = 0.01;
 const TSTOP = 360;
-const SPIKE = 0.015;
-const PACE_TARGET = 24;
+const SPIKE = 0.013;
+const PACE_TARGET = 26;
 const TOTAL_BARS = 1440;
 const MAX_SLIP = 300;
 
